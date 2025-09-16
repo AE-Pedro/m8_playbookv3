@@ -1,0 +1,364 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Playbook de Vendas Consultivo — Playbook</title>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <style>
+    /* Font stack inspirado no ecossistema Apple */
+    :root{
+      --bg:#ffffff;
+      --muted:#f5f5f7;
+      --accent:#1d1d1f; /* deep text */
+      --sub:#6e6e73; /* muted text */
+      --primary:#253151; /* sua cor primária opcional */
+      --gold:#D18B34;
+      --container:1200px;
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%}
+    body{
+      margin:0;
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+      color:var(--accent);
+      background:var(--bg);
+      -webkit-font-smoothing:antialiased;
+      -moz-osx-font-smoothing:grayscale;
+      line-height:1.45;
+    }
+    .wrap{max-width:var(--container);margin:0 auto;padding:48px 24px}
+
+    /* Header */
+    header{display:flex;align-items:center;justify-content:space-between;padding:18px 0;border-bottom:1px solid #eee}
+    .brand{display:flex;align-items:center;gap:14px}
+    .logo{width:42px;height:42px;border-radius:8px;background:linear-gradient(135deg,var(--primary),var(--gold));display:flex;align-items:center;justify-content:center;color:white;font-weight:700}
+    .title{font-size:14px;font-weight:600}
+    nav a{margin-left:18px;color:var(--sub);text-decoration:none;font-weight:600}
+
+    /* Hero */
+    .hero{display:grid;grid-template-columns:1fr 420px;gap:48px;align-items:center;padding:48px 0}
+    .hero h1{font-size:42px;margin:0;letter-spacing:-0.4px}
+    .hero p{color:var(--sub);font-size:18px}
+    .cta-row{margin-top:24px;display:flex;gap:12px}
+    .btn{display:inline-block;padding:12px 18px;border-radius:12px;font-weight:700;border:1px solid rgba(0,0,0,0.04);cursor:pointer}
+    .btn-primary{background:var(--accent);color:white}
+    .btn-ghost{background:transparent;color:var(--accent);border:1px solid #e6e6e6}
+
+    /* Card area */
+    .card{background:linear-gradient(180deg,#fff,#fbfbfd);border-radius:14px;padding:18px;box-shadow:0 6px 30px rgba(30,30,30,0.06);}
+
+    /* Grid for steps */
+    .steps{display:grid;grid-template-columns:repeat(2,1fr);gap:18px;margin-top:28px}
+    .step{padding:20px;border-radius:10px;border:1px solid #f0f0f5;background:transparent}
+    .step h3{margin:0 0 8px;font-size:18px}
+    .meta{color:var(--sub);font-size:14px}
+
+    /* Deep sections */
+    section{padding:64px 0;border-top:1px solid #f0f0f5}
+    section h2{font-size:26px;margin:0 0 12px}
+    .two-col{display:grid;grid-template-columns:1fr 420px;gap:28px;align-items:start}
+
+    /* Table / list styles */
+    .list{display:grid;gap:12px}
+    .list .item{padding:14px;border-radius:10px;border:1px solid #f0f0f5;background:white}
+
+    /* Flowchart area */
+    .flow{display:flex;justify-content:center;padding:36px 0}
+    .flow svg{max-width:100%;height:auto}
+
+    /* Reading list */
+    .reads{display:flex;gap:12px;flex-wrap:wrap}
+    .read{padding:12px 14px;border-radius:10px;border:1px solid #eee;background:linear-gradient(180deg,#fff,#fcfcfd);min-width:220px}
+    .muted{color:var(--sub)}
+
+    /* Footer */
+    footer{padding:36px 0;color:var(--sub);font-size:14px;border-top:1px solid #f0f0f5;margin-top:40px}
+
+    /* Responsive */
+    @media (max-width:980px){
+      .hero,.two-col{grid-template-columns:1fr}
+      .steps{grid-template-columns:1fr}
+    }
+
+    /* Print-friendly */
+    @media print{body{background:white}}
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="brand">
+        <div class="logo">P</div>
+        <div>
+          <div class="title">Playbook — Consultoria de Vendas</div>
+          <div class="muted">Versão: 1.0 • Gerado por Pedro</div>
+        </div>
+      </div>
+      <nav>
+        <a href="#processo">Processo</a>
+        <a href="#tecnicas">Técnicas</a>
+        <a href="#leitura">Leitura</a>
+        <a href="#fluxograma">Fluxograma</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div>
+          <h1>Playbook de Vendas Consultivo — Transforme features em valor</h1>
+          <p>Processo completo, com roteiro de reuniões, técnicas aplicáveis, scripts de pitch por fase e material de apoio para time comercial. Design clean, pronto para apresentação ao cliente final.</p>
+
+          <div class="cta-row">
+            <a class="btn btn-primary" href="#processo">Ver o processo</a>
+            <a class="btn btn-ghost" href="#fluxograma">Ver fluxograma</a>
+          </div>
+
+          <div style="margin-top:28px;color:var(--sub);font-size:15px">
+            <strong>Resumo rápido:</strong> 7 etapas — Pré-venda, Abertura, Diagnóstico, Conexão Dor→Solução, Validação, Fechamento e Pós-venda.
+          </div>
+        </div>
+        <div>
+          <div class="card">
+            <h3 style="margin-top:0">Ficha rápida</h3>
+            <p class="muted">Tempo médio por ciclo: 30–90 dias</p>
+            <p class="muted">Stakeholders típicos: Gerente Comercial, Head de Operações, CFO</p>
+            <p class="muted">Principais técnicas: SPIN, BANT, Value Selling, ROI Selling</p>
+            <div style="margin-top:12px">
+              <a class="btn btn-primary" href="#leitura">Material de leitura</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="processo">
+        <h2>Processo de Vendas — Detalhado</h2>
+        <p class="muted">Abaixo cada etapa com objetivos, atividades, perguntas-chave e exemplos de pitch. Use como roteiro nas reuniões.</p>
+
+        <div class="steps">
+          <div class="step card">
+            <h3>1. Pré-venda / Preparação</h3>
+            <div class="meta">Objetivo: mapear perfil e capacidade antes do contato.</div>
+            <ul style="margin-top:10px;color:var(--sub)">
+              <li>Definir ICP e segmentação por valor.</li>
+              <li>Aplicar BANT no primeiro contato para filtrar oportunidades.</li>
+              <li>Mapear stakeholders e histórico via LinkedIn e site.</li>
+              <li>Perguntas-chave: Quem decide? Existe orçamento? Urgência?</li>
+            </ul>
+            <div style="margin-top:10px"><strong>Pitch inicial:</strong> "Posso validar rapidamente alguns pontos para focarmos no que realmente traz resultado?"</div>
+          </div>
+
+          <div class="step card">
+            <h3>2. Abertura da Reunião</h3>
+            <div class="meta">Objetivo: alinhar agenda e criar rapport.</div>
+            <ul style="margin-top:10px;color:var(--sub)">
+              <li>Apresente agenda em 30 segundos.</li>
+              <li>Busque conexão (linkedin, referência, contexto do mercado).</li>
+              <li>Confirme tempo disponível e expectativas.</li>
+            </ul>
+            <div style="margin-top:10px"><strong>Script:</strong> "Obrigado pela disponibilidade. Hoje vamos entender o contexto de vocês e validar próximos passos. Combina?"</div>
+          </div>
+
+          <div class="step card">
+            <h3>3. Diagnóstico / Descoberta</h3>
+            <div class="meta">Objetivo: mapear dores, impactos e critérios de sucesso.</div>
+            <ul style="margin-top:10px;color:var(--sub)">
+              <li>Use SPIN para estruturar perguntas (Situação, Problema, Implicação, Necessidade).</li>
+              <li>Complementar com GPCT para entender metas e prazos.</li>
+              <li>Documente respostas em formato problema → impacto → evidência.</li>
+            </ul>
+            <div style="margin-top:10px"><strong>Exemplo de pergunta:</strong> "Quais os maiores impactos hoje quando X acontece?"</div>
+          </div>
+
+          <div class="step card">
+            <h3>4. Conexão Dor → Solução</h3>
+            <div class="meta">Objetivo: ligar cada dor a uma feature e benefício mensurável.</div>
+            <ul style="margin-top:10px;color:var(--sub)">
+              <li>Estruture: Problema → Feature → Benefício → Métrica de sucesso.</li>
+              <li>Use cases e provas concretas (ex.: "reduz 30% do tempo X").</li>
+              <li>Evite jargões; fale em termos de resultados.</li>
+            </ul>
+            <div style="margin-top:10px"><strong>Pitch:</strong> "Essa funcionalidade reduz... e gera... — ajudando a atingir..."</div>
+          </div>
+
+          <div class="step card">
+            <h3>5. Validação & Construção de Valor</h3>
+            <div class="meta">Objetivo: tangibilizar ROI e reduzir risco.</div>
+            <ul style="margin-top:10px;color:var(--sub)">
+              <li>Monte um cálculo simples de ROI para o cliente.</li>
+              <li>Apresente prova social: 1–2 cases similares.</li>
+              <li>Confirme critérios de sucesso e KPIs.</li>
+            </ul>
+            <div style="margin-top:10px"><strong>Exemplo:</strong> "Se conseguirmos reduzir X em Y, o impacto financeiro será Z."</div>
+          </div>
+
+          <div class="step card">
+            <h3>6. Encaminhamento / Fechamento</h3>
+            <div class="meta">Objetivo: definir próximos passos claros e minimizar objeções.</div>
+            <ul style="margin-top:10px;color:var(--sub)">
+              <li>Use Trial Close para verificar prontidão.</li>
+              <li>Proponha opções (proposta comercial / reunião técnica / prova de conceito).</li>
+              <li>Documente responsabilidades e prazos.</li>
+            </ul>
+            <div style="margin-top:10px"><strong>Script:</strong> "Qual é o melhor próximo passo para vocês: proposta ou alinhamento técnico?"</div>
+          </div>
+
+          <div class="step card">
+            <h3>7. Pós-venda / Sucesso</h3>
+            <div class="meta">Objetivo: garantir adoção e transformar cliente em promotor.</div>
+            <ul style="margin-top:10px;color:var(--sub)">
+              <li>Plano de onboarding com checkpoints.</li>
+              <li>Follow-ups: 7 dias, 30 dias, 90 dias.</li>
+              <li>Medição: NPS + KPIs definidos no início.</li>
+            </ul>
+            <div style="margin-top:10px"><strong>Pitch follow-up:</strong> "Como está sendo a experiência? Qual impacto já perceberam?"</div>
+          </div>
+
+        </div>
+      </section>
+
+      <section id="tecnicas">
+        <h2>Técnicas e Ferramentas Recomendadas</h2>
+        <div class="two-col">
+          <div>
+            <div class="list">
+              <div class="item card">
+                <h3>SPIN Selling</h3>
+                <p class="muted">Use para estruturar o diagnóstico com perguntas que guiam o cliente a reconhecer a gravidade do problema.</p>
+                <ul class="muted">
+                  <li>Situação: mapear contexto</li>
+                  <li>Problema: identificar gaps</li>
+                  <li>Implicação: explorar impacto</li>
+                  <li>Necessidade: consolidar valor</li>
+                </ul>
+              </div>
+
+              <div class="item card">
+                <h3>BANT</h3>
+                <p class="muted">Rápida qualificação: Budget, Authority, Need, Timing — ideal para pré-venda.</p>
+              </div>
+
+              <div class="item card">
+                <h3>Value / ROI Selling</h3>
+                <p class="muted">Foque em métricas e retorno financeiro claro — construa modelos simples de ROI.</p>
+              </div>
+
+              <div class="item card">
+                <h3>Storytelling & Prova Social</h3>
+                <p class="muted">Cases e histórias curtas aumentam credibilidade e facilitam decisão.</p>
+              </div>
+
+            </div>
+          </div>
+
+          <aside>
+            <div class="card">
+              <h4 style="margin:0 0 8px">Checklist prático (use em calls)</h4>
+              <ol class="muted">
+                <li>Validar ICP & BANT antes da call</li>
+                <li>Iniciar com agenda e rapport</li>
+                <li>Fazer perguntas SPIN e anotar impactos</li>
+                <li>Conectar cada dor a uma feature e métrica</li>
+                <li>Fechar com próxima etapa e responsável</li>
+              </ol>
+            </div>
+          </aside>
+        </div>
+      </section>
+
+      <section id="leitura">
+        <h2>Leituras e Recursos</h2>
+        <p class="muted">Textos recomendados para aprofundamento técnico e comportamental do time.</p>
+        <div class="reads">
+          <div class="read card">
+            <strong>Predictable Revenue</strong>
+            <div class="muted">Aaron Ross — Playbook de outbound e construção de motores de receita.</div>
+          </div>
+          <div class="read card">
+            <strong>SPIN Selling</strong>
+            <div class="muted">Neil Rackham — Estrutura de perguntas e pesquisa aplicada a vendas complexas.</div>
+          </div>
+          <div class="read card">
+            <strong>The Challenger Sale</strong>
+            <div class="muted">Dixon & Adamson — Abordagens para ensinar e desafiar clientes.</div>
+          </div>
+          <div class="read card">
+            <strong>Sell with a Story</strong>
+            <div class="muted">Paul Smith — Como usar narrativa para vender com mais impacto.</div>
+          </div>
+          <div class="read card">
+            <strong>Customer Success</strong>
+            <div class="muted">Dan Steinman, Lincoln Murphy, Nick Mehta — Fundamentos de Customer Success.</div>
+          </div>
+        </div>
+      </section>
+
+      <section id="fluxograma">
+        <h2>Fluxograma do Processo</h2>
+        <p class="muted">Visão linear para quick-reference (use para treinar o time).</p>
+        <div class="flow card">
+          <!-- SVG flowchart simples e elegante -->
+          <svg width="900" height="220" viewBox="0 0 900 220" xmlns="http://www.w3.org/2000/svg" aria-label="Fluxograma do processo">
+            <defs>
+              <linearGradient id="g1" x1="0" x2="1">
+                <stop offset="0%" stop-color="#253151" />
+                <stop offset="100%" stop-color="#D18B34" />
+              </linearGradient>
+              <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+                <feDropShadow dx="0" dy="6" stdDeviation="8" flood-color="#000" flood-opacity="0.08"/>
+              </filter>
+            </defs>
+
+            <!-- nodes -->
+            <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto" font-size="14" fill="#fff" text-anchor="middle">
+              <rect x="20" y="30" rx="12" ry="12" width="140" height="60" fill="#253151" filter="url(#shadow)" />
+              <text x="90" y="64">Pré-venda</text>
+
+              <rect x="180" y="30" rx="12" ry="12" width="140" height="60" fill="#253151" filter="url(#shadow)" />
+              <text x="250" y="64">Abertura</text>
+
+              <rect x="340" y="30" rx="12" ry="12" width="140" height="60" fill="#253151" filter="url(#shadow)" />
+              <text x="410" y="64">Diagnóstico</text>
+
+              <rect x="500" y="30" rx="12" ry="12" width="160" height="60" fill="#253151" filter="url(#shadow)" />
+              <text x="580" y="64">Conexão Dor→Solução</text>
+
+              <rect x="680" y="30" rx="12" ry="12" width="160" height="60" fill="#253151" filter="url(#shadow)" />
+              <text x="760" y="64">Validação</text>
+
+              <rect x="350" y="120" rx="12" ry="12" width="140" height="60" fill="#253151" filter="url(#shadow)" />
+              <text x="420" y="154">Fechamento</text>
+
+              <rect x="520" y="120" rx="12" ry="12" width="220" height="60" fill="#253151" filter="url(#shadow)" />
+              <text x="630" y="154">Pós-venda & Sucesso</text>
+            </g>
+
+            <!-- arrows -->
+            <g stroke="#bfc4cc" stroke-width="2" fill="none" stroke-linecap="round">
+              <path d="M160 60 L180 60"/>
+              <path d="M320 60 L340 60"/>
+              <path d="M480 60 L500 60"/>
+              <path d="M660 60 L680 60"/>
+              <path d="M410 90 L410 120"/>
+              <path d="M490 150 L520 150"/>
+            </g>
+          </svg>
+        </div>
+
+        <p class="muted" style="margin-top:12px">Observação: personalize as mensagens e métricas com dados do cliente para aumentar a aderência do discurso.</p>
+      </section>
+
+    </main>
+
+    <footer>
+      <div style="display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap">
+        <div>
+          <strong>Pedro — Playbook de Vendas Consultivo</strong>
+          <div class="muted">Gere este material como base para treinamento interno e apresentação ao cliente.</div>
+        </div>
+        <div class="muted">Última atualização: 16/09/2025</div>
+      </div>
+    </footer>
+  </div>
+</body>
+</html>
